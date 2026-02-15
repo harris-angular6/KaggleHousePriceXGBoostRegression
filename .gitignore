@@ -1,0 +1,31 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+
+# ML Models
+*.h5
+*.pkl
+*.joblib
+*.model
+*.weights
+model.tar.gz
+
+# Large data files (uncomment if needed)
+# *.csv
+# *.parquet
+# data/
+
+# System
+.DS_Store
+*.swp
+*~
